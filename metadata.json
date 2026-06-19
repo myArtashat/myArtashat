@@ -1,0 +1,6 @@
+{
+  "name": "MyArtashat",
+  "description": "Իմ Արտաշատ պաշտոնական հավելված՝ ինտեգրված լրատվական բաժնով, ծանուցումների համակարգով և հարմարավետ նավիգացիայով:",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
